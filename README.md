@@ -1,6 +1,10 @@
 # ClashX Meta 科学上网资源下载
 
-
+<br>
+<div align="center">
+  <img width="150" height="150" alt="ClashXMeta" src="https://github.com/user-attachments/assets/44279e7c-7652-4d1a-8c7b-915e40920f82" />
+</div>
+<br>
 
 ## :memo: ClashX Meta 节点资源
 
